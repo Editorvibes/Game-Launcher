@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Launcher</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: #1a1a1a;
+            color: white;
+        }
+
+        h1 {
+            margin-bottom: 40px;
+        }
+
+        button {
+            padding: 15px 30px;
+            margin: 10px;
+            font-size: 1.2rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background: #007bff;
+            color: white;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🎮 Choose a Game</h1>
+
+<button onclick="goToGame('https://editorvibes.github.io/Bit-painter/')">Bit Painter</button>
+<button onclick="goToGame('https://editorvibes.github.io/Wrecking-Ball/')">Wrecking Ball</button>
+<button onclick="goToGame('https://editorvibes.github.io/dino-dash/')">Dino Dash</button>
+
+<script>
+    function goToGame(url) {
+        window.location.href = url; // takes you directly to the game
+    }
+</script>
+
+</body>
+</html>
